@@ -1,0 +1,22 @@
+{
+  "name": "key-retire-window",
+  "version": "0.1.0",
+  "description": "Verification keyset with two-phase retirement: unpublished keys stay usable until the longest token they could have signed expires, distrusted keys evict immediately.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run" },
+  "keywords": ["jwks", "jwt", "key-rotation", "kid", "revocation", "verification"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/nradawg/key-retire-window.git" },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "@types/node": "^26.1.2", "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
